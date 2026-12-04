@@ -2,6 +2,10 @@
 
 버전은 SemVer 를 따르고, 서버(MCP `appbox`) 버전과 별개입니다. 고객에게는 `main` 브랜치의 버전이 올라갈 때 업데이트가 전달됩니다.
 
+## 1.1.3 — 2026-12-04
+
+- 스킬과 README 에서 사용자 여정과 이벤트 키 도구 안내를 뺌. `weekly-report` 는 MCP 로 볼 수 없는 성과를 `appbox_get_capabilities` 의 안내대로 콘솔 화면으로 돌림, `check-setup` 의 APNs 안내 문구를 서버 응답과 맞춤
+
 ## 1.1.2 — 2026-11-12
 
 - 디렉토리 정책(Verified 조직이 아닌 플러그인) 맞춤: 스킬 6종의 `allowed-tools` 를 뺌. 도구는 그대로 쓰고, Claude Code 가 AppBox 도구를 처음 부를 때 사용 허락을 묻는다
